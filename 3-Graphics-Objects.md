@@ -1,0 +1,1 @@
+The module provides the following classes of drawable objects: Points, Lines, Circles, Oval, Rectangles, RoundedRectangle, Polygon, and Text.  All objects are initially created unfilled with a black outline.  All graphics objects support the following generic set of methods: 
