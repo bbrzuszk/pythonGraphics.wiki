@@ -1,0 +1,37 @@
+A **GraphWin** object represents a window on the screen where graphical images may be drawn.  A program may define any number of **GraphWin**s a **GraphWin** understands the following methods:
+* GraphWin(title, width, height): Constructs a new graphics window for drawing on the screen.  The parameters are optional, the default size is 200x200
+
+    Example: `win = GraphWin("Title", 600, 400)`
+* plot(x, y, color): Draws the pixel at _(x,y)_ in the window. Color is optional; black is the default.
+
+    Example: `win.plot(35, 40, "red")`
+
+* plotPixel(x, y, color): Draws the pixel at the "raw" position _(x,y)_, ignoring any coordinate transformations set up by **setCoords**
+
+    Example: `win.plotPixel(35, 40, "green")`
+
+* setBackground(color): Sets the window background to the given color.  the default background color depends on your system.
+
+    Example: `win.setBackground("white")`
+
+* close(): Closes the on-screen window
+
+    Example: `win.close()`
+
+* getMouse(): Pauses for the user to click a mouse in the window and returns where the mouse was clicked as a **Point** object
+ 
+    Example: `clickPoint = win.getMouse()`
+
+* checkMouse(): Similar to **getMouse()**, but does not pause for a user click.  Returns the last point where the mouse was clicked or **None** if the window has not been clicked since the previous call to **checkMouse** or **getMouse**.  this is particularly useful for controlling animation loops.
+
+    Example: `clickPoint = win.checkMouse()`
+    _Note: clickPoint may be None_
+
+* getKey(): Pauses for the user to type a key on the keyboard and returns a string representing the key that was pressed. 
+    
+    Example: `keyString = win.getKey()`
+
+* checkKey(): Similar to **getKey**, but does not pause for the user to press a key.  Returns the last key that was pressed of "" if no key was pressed since the previous call to **checkKey** or **getKey**.  This is particularly useful for controlling simple animation loops
+    
+    Example: `keyString = win.checkKey()` _Note: keyString may be the empty string_
+
