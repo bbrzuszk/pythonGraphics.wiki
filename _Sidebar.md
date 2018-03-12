@@ -4,3 +4,4 @@
    1. [Point Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.1-Point-Objects-and-Methods)
    1. [Line Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.2-Line-Objects-and-Methods)
    1. [Circle Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.3-Circle-Objects-and-Methods)
+   1. [Rectangle Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.4-Rectangle-Objects-and-Methods)
