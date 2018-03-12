@@ -9,3 +9,4 @@
    1. [Oval Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.6-Oval-Objects-and-Methods)
    1. [Arc Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.7-Arc-Objects-and-Methods)
    1. [Polygon Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.8-Polygon-Objects-and-Methods)
+   1. [Text Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.9-Text-Objects-and-Methods)
