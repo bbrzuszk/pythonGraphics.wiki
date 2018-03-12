@@ -35,7 +35,7 @@ A **GraphWin** object represents a window on the screen where graphical images m
     
     Example: `keyString = win.checkKey()` _Note: keyString may be the empty string_
 
-* checkKeys(): Similar to check key but allows for up to 6 simultaneous key presses to be registered.  Returns a set of Strings that represents the keys that are currently being pressed, If no keys are being pressed since the last call to checkKeys then an empty set is returned - _Addition by DJ Carroll 2/2018_
+* checkKeys(): Similar to check key but allows for up to 6 simultaneous key presses to be registered.  Returns a set of Strings that represents the keys that are currently being pressed, If no keys are being pressed since the last call to checkKeys then an empty set is returned - _Addition by DJ Carroll 2/2018_ @dcarroll242
 
     Example: `keyStrings = win.checkKeys()` _Note: keyStrings may be an empty set_
 
