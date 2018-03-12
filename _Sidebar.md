@@ -11,3 +11,4 @@
    1. [Polygon Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.8-Polygon-Objects-and-Methods)
    1. [Text Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.9-Text-Objects-and-Methods)
 1. [Entry Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/4.-Entry-Objects-and-Methods)
+1. [Image Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/5.-Image-Objects-and-Methods)
