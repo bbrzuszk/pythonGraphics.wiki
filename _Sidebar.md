@@ -6,3 +6,4 @@
    1. [Circle Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.3-Circle-Objects-and-Methods)
    1. [Rectangle Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.4-Rectangle-Objects-and-Methods)
    1. [Rounded Rectangle Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.5-Rounded-Rectangle-Object-and-Methods)
+   1. [Oval Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.6-Oval-Objects-and-Methods)
