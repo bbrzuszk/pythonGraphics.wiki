@@ -4,6 +4,10 @@ The module provides the following classes of drawable objects: Points, Lines, Ci
 
     Example: `someObj.setFill("red")`
 
+* setActiveFill(color): Sets the interior of the object to the given color when the mouse is over the given object.  When mouse is not hovering it will revert back to color defined in setFill
+
+    Example: `someObj.setActiveFill("blue")`
+
 * setOutline(color): Sets the outline of the object to the given color.
 
     Example: `someObj.setOutline("yellow")`
