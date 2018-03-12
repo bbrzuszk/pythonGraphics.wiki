@@ -1,6 +1,6 @@
 1. [Overview](https://github.com/bbrzuszk/pythonGraphics/wiki/1-Graphics-Reference)
-1. [GraphWin Object](https://github.com/bbrzuszk/pythonGraphics/wiki/2-GraphWin-Object)
-1. [Graphics Objects](https://github.com/bbrzuszk/pythonGraphics/wiki/3-Graphics-Objects)
+1. [GraphWin Object and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/2-GraphWin-Object)
+1. [Graphics Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3-Graphics-Objects)
    1. [Point Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.1-Point-Objects-and-Methods)
    1. [Line Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.2-Line-Objects-and-Methods)
    1. [Circle Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.3-Circle-Objects-and-Methods)
@@ -10,3 +10,4 @@
    1. [Arc Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.7-Arc-Objects-and-Methods)
    1. [Polygon Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.8-Polygon-Objects-and-Methods)
    1. [Text Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/3.9-Text-Objects-and-Methods)
+1. [Entry Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/4.-Entry-Objects-and-Methods)
