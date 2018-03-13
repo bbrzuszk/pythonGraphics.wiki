@@ -13,3 +13,4 @@
 1. [Entry Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/4.-Entry-Objects-and-Methods)
 1. [Image Objects and Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/5.-Image-Objects-and-Methods)
 1. [Generating Colors](https://github.com/bbrzuszk/pythonGraphics/wiki/Generating-Colors)
+1. [Controlling Graphics Methods](https://github.com/bbrzuszk/pythonGraphics/wiki/Controlling-Graphics-Methods)
