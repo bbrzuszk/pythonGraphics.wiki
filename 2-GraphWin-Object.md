@@ -46,3 +46,6 @@ A **GraphWin** object represents a window on the screen where graphical images m
 
     Example: `keyStrings = win.checkKeys()` _Note: keyStrings may be an empty set_
 
+* getCurrentMouseLocation(): The GraphWin method getCurrentMouseLocation will return a point that represents the current location of the mouse pointer in the Graphics Window.  If the mouse rolls off the screen it will continue to return the last location it was in the window.  If the mouse has not been in the window since the program began it will return a Point at location (0, 0)
+
+    Example: `mousePointerLocation = win.getCurrentMouseLocation()` _Note: mousePointerLocation is a Point object. You can use all methods and attributes of a point upon it_
