@@ -21,6 +21,10 @@ A **GraphWin** object represents a window on the screen where graphical images m
 
     Example: `win.close()`
 
+* setCoords(xll, yll, xur, yur): Sets the coordinate system of the window. the lower-left corner is _(xll, yll)_ and the upper-right corner is _(xur, yur)_.  Currently drawn objects are redrawn and subsequent drawing is done with respect to the new coordinate system (except for plotPixel)
+
+    Example: `win.setCoords(-200,200, 200, 200)`
+## Keyboard and Mouse Controls
 * getMouse(): Pauses for the user to click a mouse in the window and returns where the mouse was clicked as a **Point** object
  
     Example: `clickPoint = win.getMouse()`
@@ -42,6 +46,3 @@ A **GraphWin** object represents a window on the screen where graphical images m
 
     Example: `keyStrings = win.checkKeys()` _Note: keyStrings may be an empty set_
 
-* setCoords(xll, yll, xur, yur): Sets the coordinate system of the window. the lower-left corner is _(xll, yll)_ and the upper-right corner is _(xur, yur)_.  Currently drawn objects are redrawn and subsequent drawing is done with respect to the new coordinate system (except for plotPixel)
-
-    Example: `win.setCoords(-200,200, 200, 200)`
