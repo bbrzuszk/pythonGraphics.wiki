@@ -2,7 +2,7 @@ Usually, the visual display of a GraphWin is updated whenever any graphics objec
 
 **update()** Causes any pending graphics operations to be carried out and the results displayed.
 
-For efficiency reasons, it is sometimes desireable to turn off the automatic updateing of a window every time one of the objects changes.  For example, in an animation, you might want to change the apperance of multiple objects before showing the next "frame" of the animation.  The GraphWin constructor includes a specila extra parameter called **autoflush** that controls this automatic updating.  By default **autoflush** is on when a window is created.  To turn it off, the **autoflush** parameter should be set to **False**, like this:
+For efficiency reasons, it is sometimes desirable to turn off the automatic updating of a window every time one of the objects changes.  For example, in an animation, you might want to change the appearance of multiple objects before showing the next "frame" of the animation.  The GraphWin constructor includes a special extra parameter called **autoflush** that controls this automatic updating.  By default **autoflush** is on when a window is created.  To turn it off, the **autoflush** parameter should be set to **False**, like this:
 
     win = GraphWin("My Animation", 400, 400, autoflush = False)
 
