@@ -1,6 +1,6 @@
 # Welcome to the Python Graphics wiki!
 
 
-![House](https://github.com/bbrzuszk/pythonGraphics/blob/master/Images/Vescovi.PNG)
+![House](https://github.com/bbrzuszk/pythonGraphics/blob/master/Images/Valera.PNG)
 
-(Created by: Dominic Vescovi, 2019)
+(Created by: Julian Valera, 2020)
