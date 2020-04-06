@@ -25,13 +25,22 @@ A **GraphWin** object represents a window on the screen where graphical images m
 
     Example: `win.setCoords(-200,200, 200, 200)`
 ## Keyboard and Mouse Controls
-* getMouse(): Pauses for the user to click a mouse in the window and returns where the mouse was clicked as a **Point** object
+* getMouse(): Pauses for the user to left-click a mouse button in the window and return where the mouse was left-clicked as a **Point** object
  
     Example: `clickPoint = win.getMouse()`
 
-* checkMouse(): Similar to **getMouse()**, but does not pause for a user click.  Returns the last point where the mouse was clicked or **None** if the window has not been clicked since the previous call to **checkMouse** or **getMouse**.  this is particularly useful for controlling animation loops.
+* checkMouse(): Similar to **getMouse()**, but does not pause for a user left-click.  Returns the last point where the mouse was left-clicked or **None** if the window has not been left-clicked since the previous call to **checkMouse** or **getMouse**.  this is particularly useful for controlling animation loops.
 
     Example: `clickPoint = win.checkMouse()`
+    _Note: clickPoint may be None_
+
+* getMouseRight(): Pauses for the user to right-click a mouse button in the window and return where the mouse was right-clicked as a **Point** object
+
+    Example: `clickPoint = win.getMouseRight()`
+
+* checkMouseRight(): Similar to **getMouseRight()**, but does not pause for a user right-click.  Returns the last point where the mouse was right-clicked or **None** if the window has not been right-clicked since the previous call to **checkMouseRight** or **getMouseRight**.  this is particularly useful for controlling animation loops.
+
+    Example: `clickPoint = win.checkMouseRight()`
     _Note: clickPoint may be None_
 
 * getKey(): Pauses for the user to type a key on the keyboard and returns a string representing the key that was pressed. 
