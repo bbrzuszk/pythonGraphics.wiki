@@ -59,3 +59,8 @@ A **GraphWin** object represents a window on the screen where graphical images m
 
 
     Example: `mousePointerLocation = win.getCurrentMouseLocation()` _Note: mousePointerLocation is a Point object. You can use all methods and attributes of a point upon it_
+
+## Mouse Attributes
+* mousePressed and mouseRtPressed: The mousePressed attribute is True when the left mouse button is pressed and False when it is not pressed. The mouseRtPressed attribute is True when the right mouse button is pressed and False when it is not pressed.
+
+     Example: `Example: win.mousePressed`
