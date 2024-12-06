@@ -4,17 +4,33 @@ The module provides the following classes of drawable objects: Points, Lines, Ci
 
     Example: `someObj.setFill("red")`
 
+* getFill(): Returns the interior color of the given object
+
+    Example: `color = someObj.getFill()`
+
 * setActiveFill(color): Sets the interior of the object to the given color when the mouse is over the given object.  When mouse is not hovering it will revert back to color defined in setFill
 
     Example: `someObj.setActiveFill("blue")`
+
+* getActiveFill(): Returns the active fill color of the given object
+
+    Example: `color = someObj.getActiveFill()`
 
 * setOutline(color): Sets the outline of the object to the given color.
 
     Example: `someObj.setOutline("yellow")`
 
+* getOutline(): Returns the outline color of the given object
+
+    Example: `color = someObj.getOutline()`
+
 * setWidth(pixels): Sets the width of the outline of the object to the desired number of pixels. (does not work for Point)
 
     Example: `someObj.setWidth(4)`
+
+* getWidth(): Returns the width of the outline of the given object
+
+    Example: `width= someObj.getWidth()`
 
 * draw(aGraphWin): Draws the object into the given GraphWin and returns the drawn object.  
 
